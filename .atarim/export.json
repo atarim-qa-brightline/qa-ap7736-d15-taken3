@@ -1,0 +1,20 @@
+{
+    "website_uuid": "6089b5ab-88cf-479a-a649-d75e5c5fbb17",
+    "exported_at": "2026-12-14T17:20:20+00:00",
+    "files": {
+        ".github/workflows/atarim-pages.yml": "4543662be615183235389a678ac0c455e2de7a11",
+        ".gitignore": "bb4e25a296447e5d6182d37ac81363a58e4d523c",
+        "README.md": "f9d4aac13fcbf9fbc10edf13cbeb6fb3348822e0",
+        "astro.config.mjs": "1288a09f461da8f376b384f172f3c43adf257b1e",
+        "package.json": "5f9a2b082bd019606ea0550f35b26297665d44e1",
+        "src/data/website.json": "a29fc24da15f1d15907240319644aad9e89b4535",
+        "src/layouts/Base.astro": "68d43bc21635034b2ee8b8a315af3c9d4745be10",
+        "src/lib/links.js": "ac96b8891c065a6d52ada5d53528138ff8f12cf8",
+        "src/lib/site.ts": "d2d77ea4a55d27a802277211a8e01bd49874fb31",
+        "src/pages/404.astro": "8f7b6246c61ed2ceabc4d83084f2f407ce8ba779",
+        "src/pages/[...slug].astro": "6d14fd5e492d0051a5ab040b65759a41a3cbf055",
+        "src/scripts/refresh.js": "45af783d127b53856cac859395dcc2ed3cde805c",
+        "static/assets/site.css": "325277c5b8bdf95e9d5cd65ccf342ae9903527f4",
+        "static/robots.txt": "db32b0e27b13f6f0ee9d53b838cbd13c1b85e8be"
+    }
+}
